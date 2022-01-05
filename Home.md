@@ -1,4 +1,4 @@
-# Welcome to the tabletop-quest wiki!
+# Welcome to the Tabletop Quest wiki!
 
 This example will be based off of [Product Hunt](https://www.producthunt.com/).
 
