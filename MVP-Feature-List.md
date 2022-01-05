@@ -16,10 +16,15 @@
 * Logged in users can create/edit/delete their reviews.
 
 # 5. Production README
-
-# 6. Bonus Features
 * Brief explanation of what the app is and does.
 * How to start the development environment/launch the application
 * Technologies used
 * Link to live site
 * Link to Wiki docs
+
+# 6. Bonus Features
+* Search Products
+* Search Users
+* Upvote System
+* Product Genres
+* AWS Upload
