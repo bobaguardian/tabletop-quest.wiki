@@ -7,5 +7,7 @@ Tabletop Quest, a [Product Hunt](https://www.producthunt.com/) clone, is a socia
 ## [Feature List](https://github.com/bobaguardian/tabletop-quest/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP).
 
+## [Database Schema](https://github.com/bobaguardian/tabletop-quest/wiki/Database-Schema)
+Schema of the PostgreSQL database.
 
 
