@@ -22,6 +22,16 @@
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
 
+## `images`
+| column name | data type | details |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| productId | integer | not null, foreign key |
+| url | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `productId` references `products` table
+
 ## Starting here are tables for the bonus features
 
 ## `reviews`
@@ -34,16 +44,6 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
-* `productId` references `products` table
-
-## `images`
-| column name | data type | details |
-|-------------|-----------|------------|
-| id | integer | not null, primary key |
-| productId | integer | not null, foreign key |
-| url | varchar | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
 * `productId` references `products` table
 
 ## `genres`
