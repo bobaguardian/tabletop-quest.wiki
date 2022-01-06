@@ -22,6 +22,8 @@
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
 
+## Starting here are tables for the bonus features
+
 ## `reviews`
 | column name | data type | details |
 |-------------|-----------|------------|
@@ -43,8 +45,6 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `productId` references `products` table
-
-## Starting here are tables for the bonus features
 
 ## `genres`
 | column name | data type | details |
