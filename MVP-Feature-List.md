@@ -9,20 +9,24 @@
 
 ## 3. Products
 * All users can view the list of products in the products page as well as the specific product detail page.
-* Logged in users can post a new product and edit/delete their own product(s)
+* Logged in users can post a new product and edit/delete their own product(s) 
 
-## 4. Product Reviews
+## 4. Product Profile Page
+* All users can view a product detail page upon clicking on a product in the list of products page
+* Logged in users can edit/delete their own products form the product profile page
+
+## 5. Product Reviews (If time permits)
 * All users can view the reviews on a specific product via the product detail page.
 * Logged in users can create/edit/delete their reviews.
 
-## 5. Production README
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start the development environment/launch the application
 * Technologies used
 * Link to live site
 * Link to Wiki docs
 
-## 6. Bonus Features
+## 7. Bonus Features
 * Search Products
 * Search Users
 * Upvote System
