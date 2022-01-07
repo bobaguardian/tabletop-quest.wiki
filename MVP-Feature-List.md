@@ -15,9 +15,9 @@
 * All users can view a product detail page upon clicking on a product in the list of products page
 * Logged in users can edit/delete their own products form the product profile page
 
-## 5. Product Reviews (If time permits)
-* All users can view the reviews on a specific product via the product detail page.
-* Logged in users can create/edit/delete their reviews.
+## 5. Product Discussions (If time permits)
+* All users can view the discussions on a specific product via the product detail page.
+* Logged in users can create/edit/delete their discussions.
 
 ## 6. Production README
 * Brief explanation of what the app is and does.
