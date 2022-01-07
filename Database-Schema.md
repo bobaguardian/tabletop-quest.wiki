@@ -16,13 +16,17 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | title | varchar(50) | not null |
-| videoSrc | varchar | |
+| imageSrc | varchar | not null|
 | description | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
 
+## Starting here are tables for the bonus features
+
 ## `images`
+* Refactor product: to display > 1 product image.
+
 | column name | data type | details |
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
@@ -31,8 +35,6 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `productId` references `products` table
-
-## Starting here are tables for the bonus features
 
 ## `reviews`
 | column name | data type | details |
