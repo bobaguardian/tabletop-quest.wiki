@@ -36,13 +36,13 @@
 | updatedAt | timestamp | not null |
 * `productId` references `products` table
 
-## `reviews`
+## `discussions`
 | column name | data type | details |
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | productId | integer | not null, foreign key |
-| review| text | not null |
+| discussion| text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
