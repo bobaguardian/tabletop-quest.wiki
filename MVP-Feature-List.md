@@ -15,7 +15,7 @@
 * All users can view a product detail page upon clicking on a product in the list of products page
 * Logged in users can edit/delete their own products form the product profile page
 
-## 5. Product Discussions (If time permits)
+## 5. Product Discussions
 * All users can view the discussions on a specific product via the product detail page.
 * Logged in users can create/edit/delete their discussions.
 
