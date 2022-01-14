@@ -10,3 +10,12 @@
 
 * Any user can get a specific product
   * `GET /api/products/:id`
+
+## Discussions
+* Any user can get a list of all discussions of an associated product
+  * `GET /api/products/:id/discussions`
+
+* A logged in user can create, update, and delete discussions that they have posted
+  * `POST /api/discussions`
+  * `PUT /api/discussions/:id`
+  * `DELETE /api/discussions/:id`
